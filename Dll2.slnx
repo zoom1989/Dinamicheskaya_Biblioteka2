@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../LeaverApp2/LeaverApp2.vcxproj" />
+  <Project Path="Dll2.vcxproj" />
+</Solution>
